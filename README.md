@@ -1,5 +1,7 @@
 # QuietStreets
 
+<img src="banner.png" alt="Quiet Streets" width="600">
+
 A small VISE plugin that silences a handful of background voice lines that repeat far too often.
 
 ## What it does
