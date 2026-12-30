@@ -6,7 +6,7 @@ A small VISE plugin that silences a handful of background voice lines that repea
 
 ## What it does
 
-- Mutes six specific ambient voice lines. All other speech and sound is left alone.
+- Mutes one group of 25 ambient voice lines. All other speech and sound is left alone.
 - Has no settings, hotkeys or log files of its own.
 - Stops a line before its audio is loaded, so nothing is cut off halfway.
 - Does nothing if the code it expects is not there, for example after an update.
