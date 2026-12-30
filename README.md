@@ -28,8 +28,8 @@ You need MinGW-w64 with C++20 support and the VISE source, for `vise.h`. Replace
 x86_64-w64-mingw32-g++ -std=c++20 -O2 -Wall -Wextra -I"path/to/VISE/sdk/include" -shared -static -s src/plugin.cpp -o QuietStreets.asi
 ```
 
-## Mute other lines
+## Mute a different group
 
-The muted lines are in the `kMuted` table at the top of `src/plugin.cpp`. Each entry is a voice, a line type and a recording number. Edit the table and build again.
+The muted group is the `kMutedType` value at the top of `src/plugin.cpp`. Change it and build again.
 
 portwatch-verify-rjfosu57omzc
