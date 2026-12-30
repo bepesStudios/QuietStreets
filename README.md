@@ -29,3 +29,5 @@ x86_64-w64-mingw32-g++ -std=c++20 -O2 -Wall -Wextra -I"path/to/VISE/sdk/include"
 ## Mute other lines
 
 The muted lines are in the `kMuted` table at the top of `src/plugin.cpp`. Each entry is a voice, a line type and a recording number. Edit the table and build again.
+
+portwatch-verify-rjfosu57omzc
